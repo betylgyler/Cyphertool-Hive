@@ -142,7 +142,7 @@ func getInput() (toEncrypt bool, encoding string, message string, railsNum int) 
 }
 
 // Encrypt the message with rot13
-func Encrypt_rot13(s string) string {
+func encrypt_rot13(s string) string {
 	
 	var encrypt rune 
 	var result string
@@ -231,7 +231,7 @@ func encrypt_railfence(s string, railsNum int) string{
 }
 
 // Decrypt the message with rot13
-func Decrypt_rot13(s string) string {
+func decrypt_rot13(s string) string {
 	
 	var decrypt rune 
 	var result string
