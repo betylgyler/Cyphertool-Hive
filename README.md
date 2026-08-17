@@ -193,6 +193,9 @@ I am studying at Hive Helsinki
 #### Future Improvements
 
 **Encrypt > Rail Fence > Key**
-If user enters **num + ch** on the key section: 
-A warning message should appear "WARNING: Invalid input! Please input number only."
+
+If user enters *num + ch* on the key section: 
+
+A warning message should appear 
+"WARNING: Invalid input! Please input number only."
 
