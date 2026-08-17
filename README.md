@@ -195,7 +195,6 @@ I am studying at Hive Helsinki
 **Encrypt > Rail Fence > Key**
 
 If user enters **num + ch** on the key section <Please enter a key>: 
-
 A warning message should show 
 "WARNING: Invalid input! Please input number only."
 
