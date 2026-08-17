@@ -10,7 +10,7 @@ Stefanus Wirdatmadja, Betül Güler, Aida Kokko
 * Test & Verification: Aida Kokko
 
 ## Project Description
-* This is a program that encrypts and decrypts a secret message using three different techniques, such as ROT13, reverse, and rail fence. We divide the task by function. Aida for the ROT13 function, Betül for the Reverse function, and Stefanus for the Rail Fence, GetInput, and main function.
+This is a program that encrypts and decrypts a secret message using three different techniques, such as ROT13, reverse, and rail fence. We divide the task by function. Aida for the ROT13 function, Betül for the Reverse function, and Stefanus for the Rail Fence, GetInput, and main function.
 
 ### ROT13
 This uses similar logic with the ShiftBy task. But, in this task, we need to encrypt and decrypt the user's text by adding 13 for ROT13 and the range is ‘a’ to ‘z’. 
@@ -192,7 +192,6 @@ I am studying at Hive Helsinki
 ```
 #### Future Improvements
 
-```
 **1.Encrypt > 3.Rail Fence > Key**
 ***If user enters number+characters on the key section:*** A warning message should appear "WARNING: Invalid input! Please input number only."
-```
+
