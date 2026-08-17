@@ -2,7 +2,9 @@
 A cypher tool is an online application used in cryptography to encrypt, decrypt, encode, or decode hidden messages. In this project we used three techniques, such as ROT13, reverse, and rail fence. 
 
 ## Tools
-Stefanus Wirdatmadja, Betül Güler, Aida Kokko
+* **ROT13:** Encrypt and Decrypt
+* **Reverse:** Encrypt and Decrypt
+* **Rail Fence:** Encrypt and Decrypt
 
 ### ROT13 (Rotate by 13 Places)
 * **How it works:** Replaces each letter with the 13th letter that follows it in the alphabet. Because the alphabet has 26 letters, applying ROT13 twice gives you the original text back.
