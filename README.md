@@ -3,11 +3,14 @@
 Stefanus Wirdatmadja, Betül Güler, Aida Kokko
 
 ## Project Contribution
-* Interface (Welcome Screen): Stefanus Wirdatmadja & Aida Kokko
+* Interface (Welcome Screen): Stefanus Wirdatmadja
 * ROT13: Aida Kokko
 * Reverse: Betül Güler
 * Rail Fence: Stefanus Wirdatmadja
 * Test & Verification: Aida Kokko
+
+## Project Description
+* This is a program that encrypts and decrypts a secret message using three different techniques, such as ROT13, reverse, and rail fence. We divide the task by function. Aida for the ROT13 function, Betül for the Reverse function, and Stefanus for the Rail Fence, GetInput, and main function.
 
 ### ROT13
 This uses similar logic with the ShiftBy task. But, in this task, we need to encrypt and decrypt the user's text by adding 13 for ROT13 and the range is ‘a’ to ‘z’. 
@@ -132,7 +135,7 @@ This cypher method using the zigzag structure for encryption. It requires 2 inpu
 * **encrypt_railfence.go:** I used slice instead of array in Go because slice is more flexible. Array should be defined by constant, while slice can be defined by variable parameter. 
 
 ### Restrictions
-The key should be an positive integer greater than 1.
+The key should be a positive integer greater than 1.
 
 #### Example of encryption
 
@@ -187,5 +190,9 @@ Itgil sun Hvesia dia eHikmyt n
 Decrypted message using Rail Fence:
 I am studying at Hive Helsinki
 ```
+#### Future Improvements
 
-
+```
+**1.Encrypt > 3.Rail Fence > Key**
+***If user enters number+characters on the key section:*** A warning message should appear "WARNING: Invalid input! Please input number only."
+```
