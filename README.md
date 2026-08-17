@@ -193,5 +193,5 @@ I am studying at Hive Helsinki
 #### Future Improvements
 
 **1.Encrypt > 3.Rail Fence > Key**
-***If user enters number+characters on the key section:*** A warning message should appear "WARNING: Invalid input! Please input number only."
+If user enters number+characters on the key section: A warning message should appear "WARNING: Invalid input! Please input number only."
 
