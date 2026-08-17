@@ -190,12 +190,12 @@ Itgil sun Hvesia dia eHikmyt n
 Decrypted message using Rail Fence:
 I am studying at Hive Helsinki
 ```
-#### Future Improvements
+### Future Improvements
 
 **Encrypt > Rail Fence > Key**
 
-If user enters *num + ch* on the key section: 
+If user enters **num + ch** on the key section <Please enter a key>: 
 
-A warning message should appear 
+A warning message should show 
 "WARNING: Invalid input! Please input number only."
 
