@@ -174,7 +174,7 @@ func encrypt_reverse(a string) string {
 		case a[i] <= 'Z' && a[i] >= 'A': // for upper  case letters
 			result += string('Z' + 'A' - a[i])
 		
-		case a[i] == ' ': // for the spaces
+        default: // for the spaces and special characters
 		result+=string(a[i])
 
 		}
@@ -263,7 +263,7 @@ func decrypt_reverse(a string) string {
 		case a[i] <= 'Z' && a[i] >= 'A': // for upper  case letters
 			result += string('Z' + 'A' - a[i])
 		
-		case a[i] == ' ': // for the spaces
+        default: // for the spaces and special characters
 		result+=string(a[i])
 
 		}
