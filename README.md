@@ -112,7 +112,8 @@ This technique writes diagonally across a chosen number of "rails" (rows), then 
 ![This is an alt text.](https://user-images.githubusercontent.com/102183224/191761175-4e4f2b76-1702-4ada-93cf-de238915a7d8.png "This is a sample image.")
 
 ### Restrictions
-The key should be a positive integer greater than 1.
+* The key should be a positive integer greater than 1.
+* The key should be less than the input. Otherwise, the encryption will be useless since it will output the same as input.
 
 #### Example of encryption
 
